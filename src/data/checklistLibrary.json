@@ -1,0 +1,31 @@
+{
+  "Birthday": [
+    "Choose a theme",
+    "Create guest list",
+    "Book venue",
+    "Send invitations",
+    "Order cake",
+    "Plan decorations",
+    "Buy party favors",
+    "Create music playlist"
+  ],
+  "Wedding": [
+    "Determine budget",
+    "Pick a date",
+    "Select venue",
+    "Hire photographer",
+    "Choose wedding party",
+    "Send Save the Dates",
+    "Find the dress/suit",
+    "Catering taste testing"
+  ],
+  "General": [
+    "Confirm date and time",
+    "Send reminders",
+    "Pick up supplies",
+    "Set up venue",
+    "Take photos",
+    "Clean up",
+    "Send thank you notes"
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "t1",
+    "tone": "Fun",
+    "text": "Get ready for a {occasion}! We're throwing a bash for {guestOfHonor} and we want YOU there. Join us at {location} on {date} at {time}. Hope to see you there! RSVP to {rsvp}."
+  },
+  {
+    "id": "t2",
+    "tone": "Elegant",
+    "text": "We cordially invite you to celebrate the {occasion} of {guestOfHonor}. Please join us for an evening of celebration at {location} on the {date} at {time}. RSVP by {rsvp}."
+  },
+  {
+    "id": "t3",
+    "tone": "Playful",
+    "text": "A little birdy told us someone's having a {occasion}! Come celebrate {guestOfHonor} with us. We'll be at {location} on {date} starting at {time}. Don't forget to let {rsvp} know if you can make it!"
+  },
+  {
+    "id": "t4",
+    "tone": "Formal",
+    "text": "{host} request the pleasure of your company at the {occasion} for {guestOfHonor}. The event will be held at {location} on {date}. Formal proceedings commence at {time}. Kindly RSVP to {rsvp}."
+  },
+  {
+    "id": "t5",
+    "tone": "Warm",
+    "text": "Family and friends, we're so excited to celebrate {guestOfHonor}'s {occasion}. It would mean the world to have you with us at {location} on {date}. We'll gather at {time}. Love to see you! RSVP: {rsvp}."
+  },
+  {
+    "id": "t6",
+    "tone": "Poetic",
+    "text": "Under the stars and filled with joy, we gather to celebrate {guestOfHonor}. A {occasion} to remember for years to come. Join us at {location} on {date} at {time}. Let your presence be our gift. RSVP to {rsvp}."
+  }
+]
